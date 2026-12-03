@@ -58,7 +58,7 @@ window.MENU_DATA = [
       //   name: "زربيان لحم",
       //   price: "سادة: 4000 | مع الرز: 4500",
       //   description: "",
-      //   image: "assets/images/menu/06 meat/6.JPG",
+      //   image: "assets/images/menu/06 meat/6.jpg",
       //   visible: true 
       // },
       {
@@ -127,7 +127,7 @@ window.MENU_DATA = [
         name: "دجاج فحم",
         price: "نص: 1200 | حبة: 2400",
         description: "",
-        image: "assets/images/menu/07 chicken/3.JPG",
+        image: "assets/images/menu/07 chicken/3.jpg",
         visible: true
       },
       
@@ -142,7 +142,7 @@ window.MENU_DATA = [
         name: "دجاج شواية",
         price: "ربع: 500 | نص: 1000 | حبة: 2000",
         description: "",
-        image: "assets/images/menu/07 chicken/2.JPG",
+        image: "assets/images/menu/07 chicken/2.jpg",
         visible: true
       },
       
@@ -178,7 +178,7 @@ window.MENU_DATA = [
       //   name: "دجاج زربيان",
       //   price: "نص: 1800",
       //   description: "",
-      //   image: "assets/images/menu/07 chicken/8.JPG",
+      //   image: "assets/images/menu/07 chicken/8.jpg",
       //   visible: true
       // },
       // {
@@ -312,7 +312,7 @@ window.MENU_DATA = [
         name: "لحم صغار",
         price: "رضيع: 1500",
         description: "",
-        image: "assets/images/menu/01 breakfast/8.JPG",
+        image: "assets/images/menu/01 breakfast/8.jpg",
         visible: true
       },
       {
@@ -345,14 +345,14 @@ window.MENU_DATA = [
         name: "سلطة ملكية بيت المندي",
         price: "2500",
         description: "",
-        image: "assets/images/menu/02 salad and appetizers/9.JPG",
+        image: "assets/images/menu/02 salad and appetizers/9.jpg",
         visible: true
       },
       {
         name: "سلطة بيت المندي وسط",
         price: "1000",
         description: "",
-        image: "assets/images/menu/02 salad and appetizers/10.JPG",
+        image: "assets/images/menu/02 salad and appetizers/10.jpg",
         visible: true
       },
       {
@@ -860,7 +860,7 @@ window.MENU_DATA = [
         name: "كنافة بالشوكولاتة",
         price: "800",
         description: "",
-        image: "assets/images/menu/13 sweets/5.JPG",
+        image: "assets/images/menu/13 sweets/5.jpg",
         visible: true
       },
       {
@@ -1101,21 +1101,21 @@ window.MENU_DATA = [
         name: "عصير الفراولة",
         price: "كوب: 500 | نصف جاك: 1000 | جاك: 2000",
         description: "",
-        image: "assets/images/menu/14 juices/1.JPG",
+        image: "assets/images/menu/14 juices/1.jpg",
         visible: true
       },
       {
         name: "عصير شهر العسل مكسرات",
         price: "كوب: 600 | نصف جاك: 1200 | جاك: 2400",
         description: "",
-        image: "assets/images/menu/14 juices/2.JPG",
+        image: "assets/images/menu/14 juices/2.jpg",
         visible: true
       },
       {
         name: "عصير افكادو",
         price: "كوب: 800 | نصف جاك: 1600 | جاك: 3200",
         description: "",
-        image: "assets/images/menu/14 juices/3.JPG",
+        image: "assets/images/menu/14 juices/3.jpg",
         visible: true
       },
       {
@@ -1143,21 +1143,21 @@ window.MENU_DATA = [
         name: "عصير برتقال طازج",
         price: "كوب: 500 | نصف جاك: 1000 | جاك: 2000",
         description: "",
-        image: "assets/images/menu/14 juices/7.JPG",
+        image: "assets/images/menu/14 juices/7.jpg",
         visible: true
       },
       {
         name: "عصير مانجو طبيعي",
         price: "كوب: 300 | نصف جاك: 600 | جاك: 1200",
         description: "",
-        image: "assets/images/menu/14 juices/8.JPG",
+        image: "assets/images/menu/14 juices/8.jpg",
         visible: true
       },
       {
         name: "عصير جزر",
         price: "كوب: 400 | نصف جاك: 800 | جاك: 1600",
         description: "",
-        image: "assets/images/menu/14 juices/9.JPG",
+        image: "assets/images/menu/14 juices/9.jpg",
         visible: true
       },
       {
@@ -1171,42 +1171,42 @@ window.MENU_DATA = [
         name: "عصير ليمون",
         price: "كوب: 150 | نصف جاك: 300 | جاك: 600",
         description: "",
-        image: "assets/images/menu/14 juices/11.JPG",
+        image: "assets/images/menu/14 juices/11.jpg",
         visible: true
       },
       {
         name: "عصير بطيخ حبحب",
         price: "كوب: 400 | نصف جاك: 800 | جاك: 1600",
         description: "",
-        image: "assets/images/menu/14 juices/12.JPG",
+        image: "assets/images/menu/14 juices/12.jpg",
         visible: true
       },
       {
         name: "عصير شمام",
         price: "كوب: 300 | نصف جاك: 600 | جاك: 1200",
         description: "",
-        image: "assets/images/menu/14 juices/13.JPG",
+        image: "assets/images/menu/14 juices/13.jpg",
         visible: true
       },
       {
         name: "عصير كوكتيل مشكل",
         price: "كوب: 500 | نصف جاك: 1000 | جاك: 2000",
         description: "",
-        image: "assets/images/menu/14 juices/14.JPG",
+        image: "assets/images/menu/14 juices/14.jpg",
         visible: true
       },
       {
         name: "عصير كوكتيل طبقات",
         price: "كوب: 500 | نصف جاك: 1000 | جاك: 2000",
         description: "",
-        image: "assets/images/menu/14 juices/15.JPG",
+        image: "assets/images/menu/14 juices/15.jpg",
         visible: true
       },
       {
         name: "عصير عرائسي",
         price: "كوب: 500 | نصف جاك: 1000 | جاك: 2000",
         description: "",
-        image: "assets/images/menu/14 juices/16.JPG",
+        image: "assets/images/menu/14 juices/16.jpg",
         visible: true
       },
       {
