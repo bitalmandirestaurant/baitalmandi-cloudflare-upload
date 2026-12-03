@@ -203,14 +203,14 @@ window.MENU_DATA = [
         name: "سلتة",
         price: "عادي: 1500",
         description: "",
-        image: "assets/images/menu/03 Saltah and Fahsa/1.jpg",
+        image: "assets/images/menu/03 saltah and fahsa/1.jpg",
         visible: true
       },
       {
         name: "فحسة",
         price: "عادي: 2500 | رضيع: 3500 | غنمي: 3500",
         description: "",
-        image: "assets/images/menu/03 Saltah and Fahsa/2.jpg",
+        image: "assets/images/menu/03 saltah and fahsa/2.jpg",
         visible: true
       }
     ]
@@ -345,70 +345,70 @@ window.MENU_DATA = [
         name: "سلطة ملكية بيت المندي",
         price: "2500",
         description: "",
-        image: "assets/images/menu/02 Salad and appetizers/9.JPG",
+        image: "assets/images/menu/02 salad and appetizers/9.JPG",
         visible: true
       },
       {
         name: "سلطة بيت المندي وسط",
         price: "1000",
         description: "",
-        image: "assets/images/menu/02 Salad and appetizers/10.JPG",
+        image: "assets/images/menu/02 salad and appetizers/10.JPG",
         visible: true
       },
       {
         name: "سلطة عربية",
         price: "300",
         description: "",
-        image: "assets/images/menu/02 Salad and appetizers/1.jpg",
+        image: "assets/images/menu/02 salad and appetizers/1.jpg",
         visible: true
       },
       {
         name: "سلطة شرقية",
         price: "1000",
         description: "",
-        image: "assets/images/menu/02 Salad and appetizers/2.jpg",
+        image: "assets/images/menu/02 salad and appetizers/2.jpg",
         visible: true
       },
       {
         name: "تبولة",
         price: "300",
         description: "",
-        image: "assets/images/menu/02 Salad and appetizers/3.jpg",
+        image: "assets/images/menu/02 salad and appetizers/3.jpg",
         visible: true
       },
       {
         name: "سلطة شرايح",
         price: "300",
         description: "",
-        image: "assets/images/menu/02 Salad and appetizers/4.jpg",
+        image: "assets/images/menu/02 salad and appetizers/4.jpg",
         visible: true
       },
       // {
       //   name: "سلطة طحينية",
       //   price: "300",
       //   description: "",
-      //   image: "assets/images/menu/02 Salad and appetizers/5.jpg",
+      //   image: "assets/images/menu/02 salad and appetizers/5.jpg",
       //   visible: true
       // },
       // {
       //   name: "سلطة روسية",
       //   price: "800",
       //   description: "",
-      //   image: "assets/images/menu/02 Salad and appetizers/6.jpg",
+      //   image: "assets/images/menu/02 salad and appetizers/6.jpg",
       //   visible: true
       // },
       // {
       //   name: "بابا غنوج",
       //   price: "500",
       //   description: "",
-      //   image: "assets/images/menu/02 Salad and appetizers/7.jpg",
+      //   image: "assets/images/menu/02 salad and appetizers/7.jpg",
       //   visible: true
       // },
       // {
       //   name: "سلطة هاواي",
       //   price: "500",
       //   description: "",
-      //   image: "assets/images/menu/02 Salad and appetizers/8.jpg",
+      //   image: "assets/images/menu/02 salad and appetizers/8.jpg",
       //   visible: true
       // },
       
@@ -416,70 +416,70 @@ window.MENU_DATA = [
         name: "فتوش عربي",
         price: "500",
         description: "",
-        image: "assets/images/menu/02 Salad and appetizers/11.jpg",
+        image: "assets/images/menu/02 salad and appetizers/11.jpg",
         visible: true
       },
       // {
       //   name: "سلطة تونة",
       //   price: "800",
       //   description: "",
-      //   image: "assets/images/menu/02 Salad and appetizers/12.jpg",
+      //   image: "assets/images/menu/02 salad and appetizers/12.jpg",
       //   visible: true
       // },
       {
         name: "سلطة زبادي",
         price: "500",
         description: "",
-        image: "assets/images/menu/02 Salad and appetizers/13.jpg",
+        image: "assets/images/menu/02 salad and appetizers/13.jpg",
         visible: true
       },
       {
         name: "شفوت",
         price: "500",
         description: "",
-        image: "assets/images/menu/02 Salad and appetizers/14.jpeg",
+        image: "assets/images/menu/02 salad and appetizers/14.jpeg",
         visible: true
       },
       {
         name: "متبل",
         price: "500",
         description: "",
-        image: "assets/images/menu/02 Salad and appetizers/15.jpg",
+        image: "assets/images/menu/02 salad and appetizers/15.jpg",
         visible: true
       },
       {
         name: "حمص",
         price: "500",
         description: "",
-        image: "assets/images/menu/02 Salad and appetizers/16.jpg",
+        image: "assets/images/menu/02 salad and appetizers/16.jpg",
         visible: true
       },
       {
         name: "مقبلات شامية",
         price: "1000",
         description: "",
-        image: "assets/images/menu/02 Salad and appetizers/17.jpg",
+        image: "assets/images/menu/02 salad and appetizers/17.jpg",
         visible: true
       },
       // {
       //   name: "سلطة مقشر",
       //   price: "800",
       //   description: "",
-      //   image: "assets/images/menu/02 Salad and appetizers/18.jpg",
+      //   image: "assets/images/menu/02 salad and appetizers/18.jpg",
       //   visible: true
       // },
       {
         name: "مجنونة",
         price: "550",
         description: "",
-        image: "assets/images/menu/02 Salad and appetizers/19.jpg",
+        image: "assets/images/menu/02 salad and appetizers/19.jpg",
         visible: true
       },
       {
         name: "سلطة فتوش",
         price: "600",
         description: "",
-        image: "assets/images/menu/02 Salad and appetizers/20.jpg",
+        image: "assets/images/menu/02 salad and appetizers/20.jpg",
         visible: true
       }
     ]
@@ -544,7 +544,7 @@ window.MENU_DATA = [
         name: "إيدام ملوخية / بامية",
         price: "500",
         description: "",
-        image: "assets/images/menu/05 Idam/2.jpg",
+        image: "assets/images/menu/05 idam/2.jpg",
         visible: true
       },
       
@@ -552,7 +552,7 @@ window.MENU_DATA = [
         name: "إيدام مشكل (عادي/فرن)",
         price: "500",
         description: "",
-        image: "assets/images/menu/05 Idam/1.jpg",
+        image: "assets/images/menu/05 idam/1.jpg",
         visible: true
       },
       
@@ -560,30 +560,20 @@ window.MENU_DATA = [
       //   name: "مسقع بالبيض / محشي",
       //   price: "600",
       //   description: "",
-      //   image: "assets/images/menu/05 Idam/3.jpg",
+      //   image: "assets/images/menu/05 idam/3.jpg",
       //   visible: true
       // },
       {
         name: "مكرونة سبيجتي",
         price: "500",
         description: "",
-        image: "assets/images/menu/05 Idam/4.jpg",
+        image: "assets/images/menu/05 idam/4.jpg",
         visible: true
       }
     ]
   },
 
   // ********************************************************************
-
- 
-
- 
-
- 
-
-  // ********************************************************************
-
- 
 
   {
     id: "pizza",
