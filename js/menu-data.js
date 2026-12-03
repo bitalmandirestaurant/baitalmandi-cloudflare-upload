@@ -81,35 +81,35 @@ window.MENU_DATA = [
         name: "مشكل مشاوي",
         price: "صغير: 2500 | وسط: 5500 | كبير: 9000",
         description: "",
-        image: "assets/images/menu/08 Grill section/1.jpg",
+        image: "assets/images/menu/08 grill section/1.jpg",
         visible: true
       },
       {
         name: "كباب",
         price: "دجاج نفر: 1500 | لحم نفر: 1500 | صنعاني نفر: 1500",
         description: "",
-        image: "assets/images/menu/08 Grill section/2.jpg",
+        image: "assets/images/menu/08 grill section/2.jpg",
         visible: true
       },
       {
         name: "شيش طاووق",
         price: "نفر: 1500",
         description: "",
-        image: "assets/images/menu/08 Grill section/3.jpg",
+        image: "assets/images/menu/08 grill section/3.jpg",
         visible: true
       },
       {
         name: "لحم مشوي",
         price: "نفر: 1500",
         description: "",
-        image: "assets/images/menu/08 Grill section/4.jpg",
+        image: "assets/images/menu/08 grill section/4.jpg",
         visible: true
       },
       {
         name: "جوانح دجاج",
         price: "1200",
         description: "",
-        image: "assets/images/menu/08 Grill section/5.jpg",
+        image: "assets/images/menu/08 grill section/5.jpg",
         visible: true
       },
       
